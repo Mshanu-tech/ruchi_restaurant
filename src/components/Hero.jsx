@@ -48,7 +48,7 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="font-display text-xl sm:text-2xl text-chili mb-1"
           >
-            രുചി റസ്റ്റോറൻ്റ്
+            സഫ്രൺ ഹൗസ്
           </motion.p>
 
           <motion.h1
@@ -57,9 +57,9 @@ export default function Hero() {
             transition={{ duration: 0.8, delay: 0.15 }}
             className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-semibold leading-[1.05] sm:leading-[1.02] text-ink"
           >
-            Ruchi<span className="text-chili">.</span>
+            Saffron<span className="text-chili">.</span>
             <br />
-            Taste of <span className="italic font-normal">Mavoor.</span>
+            Taste of <span className="italic font-normal">Kerala.</span>
           </motion.h1>
 
           <motion.p
@@ -68,8 +68,8 @@ export default function Hero() {
             transition={{ duration: 0.7, delay: 0.3 }}
             className="mt-5 sm:mt-6 text-ink/60 text-base sm:text-lg max-w-md mx-auto lg:mx-0"
           >
-            Slow-cooked biriyani, smoke-roasted mandi, and Kerala classics —
-            served fresh, every single day from 6 AM to 10 PM.
+            Slow-cooked biriyani, smoke-roasted grills, and Kerala classics —
+            served fresh, every single day from 10 AM to 11 PM.
           </motion.p>
 
           <motion.div
@@ -85,7 +85,7 @@ export default function Hero() {
               <CalendarCheck size={18} /> Reserve Table
             </Link>
             <a
-              href="https://wa.me/919747266296"
+              href="https://wa.me/919876543210"
               target="_blank"
               rel="noreferrer"
               className="px-6 py-3 sm:py-3.5 rounded-full bg-curry text-white font-semibold shadow-lg shadow-curry/20 hover:-translate-y-0.5 transition-all text-center w-full sm:w-auto"
@@ -107,7 +107,7 @@ export default function Hero() {
             className="mt-7 sm:mt-8 flex items-center justify-center lg:justify-start gap-2 text-sm text-ink/50"
           >
             <Clock size={16} className="text-curry" />
-            Open daily · 6:00 AM – 10:00 PM
+            Open daily · 10:00 AM – 11:00 PM
           </motion.div>
         </div>
 
@@ -146,8 +146,8 @@ export default function Hero() {
           </div>
 
           <div className="absolute -bottom-5 -left-4 sm:-bottom-6 sm:-left-6 glass rounded-2xl p-3 sm:p-4 shadow-xl hidden sm:block">
-            <p className="font-display text-xl sm:text-2xl text-chili font-semibold">12+</p>
-            <p className="text-xs text-ink/50">Years serving Mavoor</p>
+            <p className="font-display text-xl sm:text-2xl text-chili font-semibold">8+</p>
+            <p className="text-xs text-ink/50">Years serving families</p>
           </div>
         </motion.div>
       </div>

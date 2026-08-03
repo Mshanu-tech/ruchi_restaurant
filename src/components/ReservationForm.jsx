@@ -33,7 +33,7 @@ export default function ReservationForm() {
               <CheckCircle2 size={56} className="text-curry mb-4" />
             </motion.div>
             <h3 className="font-display text-2xl font-semibold">Table Reserved!</h3>
-            <p className="text-ink/55 text-sm mt-2">We'll confirm on WhatsApp / call shortly. See you at Ruchi.</p>
+            <p className="text-ink/55 text-sm mt-2">We'll confirm on WhatsApp / call shortly. See you at Saffron House.</p>
           </motion.div>
         )}
       </AnimatePresence>

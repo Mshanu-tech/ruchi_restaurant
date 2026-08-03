@@ -54,11 +54,11 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-5 md:px-8 flex items-center justify-between">
           <Link to="/" className="flex items-center gap-2 group">
             <img
-              src="/Logo.png"
-              alt="Ruchi Restaurant logo"
+              src="/logo.svg"
+              alt="Saffron House logo"
               className="h-10 w-auto object-contain"
             />
-            <span className="font-display text-xl font-semibold text-ink">Ruchi</span>
+            <span className="font-display text-xl font-semibold text-ink">Saffron House</span>
           </Link>
 
           <nav className="hidden lg:flex items-center gap-1">
@@ -74,8 +74,8 @@ export default function Navbar() {
           </nav>
 
           <div className="hidden lg:flex items-center gap-3">
-            <a href="tel:+919747266296" className="flex items-center gap-2 text-sm font-semibold text-ink/80 hover:text-chili transition-colors">
-              <Phone size={16} /> 097472 66296
+            <a href="tel:+919876543210" className="flex items-center gap-2 text-sm font-semibold text-ink/80 hover:text-chili transition-colors">
+              <Phone size={16} /> +91 98765 43210
             </a>
             <button
               onClick={() => goTo({ to: "/contact" })}
@@ -117,8 +117,8 @@ export default function Navbar() {
                   {link.label}
                 </motion.button>
               ))}
-              <a href="tel:+919747266296" className="mt-6 text-turmeric font-semibold flex items-center gap-2">
-                <Phone size={16} /> 097472 66296
+              <a href="tel:+919876543210" className="mt-6 text-turmeric font-semibold flex items-center gap-2">
+                <Phone size={16} /> +91 98765 43210
               </a>
             </motion.div>
           </motion.div>

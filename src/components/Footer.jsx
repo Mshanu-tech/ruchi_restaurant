@@ -12,14 +12,14 @@ export default function Footer() {
         <div>
           <Link to="/" className="flex items-center gap-2 mb-4">
             <img
-              src="/Logo.png"
-              alt="Ruchi Restaurant logo"
+              src="/logo.svg"
+              alt="Saffron House logo"
               className="h-10 w-auto object-contain rounded-full"
             />
-            <span className="font-display text-xl font-semibold">Ruchi</span>
+            <span className="font-display text-xl font-semibold">Saffron House</span>
           </Link>
           <p className="text-cream/50 text-sm leading-relaxed">
-            Authentic Kerala cuisine on the Mavoor–Areacode Road. Dine in, takeaway, drive-through, delivery & catering.
+            Modern Kerala comfort food with bold spice, warm hospitality, and a welcoming family dining experience.
           </p>
           <div className="flex gap-3 mt-5">
             <a href="#" aria-label="Instagram" className="w-9 h-9 rounded-full bg-white/5 hover:bg-chili flex items-center justify-center transition-colors"><AtSign size={16} /></a>
@@ -46,10 +46,10 @@ export default function Footer() {
           <h4 className="font-semibold mb-4 text-sm uppercase tracking-wider text-cream/70">Contact</h4>
           <p className="flex items-start gap-2 text-sm text-cream/50 mb-3">
             <MapPin size={14} className="text-turmeric mt-0.5 shrink-0" />
-            Kozhikode - Mavoor - Areacode Road, Mavoor, Kerala 673661
+            12, River View Street, New Town, Kochi, Kerala 682001
           </p>
-          <a href="tel:+919747266296" className="flex items-center gap-2 text-sm text-cream/70 hover:text-turmeric transition-colors mb-5">
-            <Phone size={14} /> 097472 66296
+          <a href="tel:+919876543210" className="flex items-center gap-2 text-sm text-cream/70 hover:text-turmeric transition-colors mb-5">
+            <Phone size={14} /> +91 98765 43210
           </a>
 
           <h4 className="font-semibold mb-2 text-sm uppercase tracking-wider text-cream/70">Newsletter</h4>
@@ -74,7 +74,7 @@ export default function Footer() {
       </div>
 
       <div className="max-w-7xl mx-auto px-5 md:px-8 pt-8 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-cream/40">
-        <p>© {new Date().getFullYear()} Ruchi Restaurant, Mavoor. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Saffron House. All rights reserved.</p>
         <div className="flex gap-5">
           <a href="#" className="hover:text-turmeric transition-colors">Privacy Policy</a>
           <a href="#" className="hover:text-turmeric transition-colors">Terms</a>

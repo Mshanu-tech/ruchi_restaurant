@@ -32,8 +32,8 @@ export default function LoadingScreen() {
             transition={{ duration: 0.6 }}
             className="text-center"
           >
-            <p className="font-display text-4xl md:text-6xl">Ruchi</p>
-            <p className="mt-1 text-turmeric text-lg tracking-[0.3em] uppercase font-mono-price">Restaurant</p>
+            <p className="font-display text-4xl md:text-6xl">Saffron</p>
+            <p className="mt-1 text-turmeric text-lg tracking-[0.3em] uppercase font-mono-price">House</p>
           </motion.div>
           <div className="mt-10 w-56 h-[2px] bg-white/10 overflow-hidden rounded-full">
             <div

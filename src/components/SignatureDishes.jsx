@@ -14,7 +14,7 @@ export default function SignatureDishes() {
       <div className="max-w-7xl mx-auto px-5 md:px-8">
         <SectionHeading
           eyebrow="Signature Dishes"
-          title="What Mavoor keeps coming back for."
+          title="What families keep coming back for."
           subtitle="Four dishes that built our name — the rest of the menu earns its place next to them."
         />
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">

@@ -20,7 +20,7 @@ export default function GalleryPage() {
   return (
     <div className="pt-32 pb-24 min-h-screen bg-canvas">
       <div className="max-w-7xl mx-auto px-5 md:px-8">
-        <SectionHeading eyebrow="Gallery" title="A look inside Ruchi." align="left" />
+        <SectionHeading eyebrow="Gallery" title="A look inside Saffron House." align="left" />
 
         <div className="flex gap-2 mb-8 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
           {tags.map((t) => (

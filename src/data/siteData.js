@@ -3,7 +3,7 @@ export const testimonials = [
     name: "Anoop K",
     location: "Kozhikode",
     rating: 5,
-    text: "The beef biriyani here is unmatched. Been eating at Ruchi for six years and the quality never dips.",
+    text: "The biriyani here is unmatched. We've been coming for years and the flavors still feel like home.",
     photo: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80",
   },
   {
@@ -15,7 +15,7 @@ export const testimonials = [
   },
   {
     name: "Sudheesh M",
-    location: "Areacode",
+    location: "Thrissur",
     rating: 4,
     text: "Best ghee dosa on this stretch of the highway. Service is quick even during peak hours.",
     photo: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=300&q=80",
@@ -98,23 +98,23 @@ export const whyChooseUs = [
 ];
 
 export const teamStory = {
-  story: "Ruchi Restaurant started in 2013 as a ten-table roadside kitchen on the Mavoor–Areacode stretch, cooking the same biriyani recipe our founder's mother used for family functions. Word spread along the highway before we spread the menu.",
-  mission: "To serve honest, generously-spiced Kerala food, fast enough for a lunch break and good enough for a celebration.",
-  vision: "To be the first name every traveller on this road thinks of when they're hungry — and the last stop before they leave Mavoor full.",
+  story: "Saffron House began in 2017 as a cozy neighborhood kitchen serving soulful Kerala flavors for family dinners, weekend gatherings, and special occasions. Our recipes grew from generations of home cooking and a love for warm hospitality.",
+  mission: "To serve honest, generously-spiced Kerala food that feels comforting, festive, and unforgettable every time.",
+  vision: "To become the first place families think of for a relaxed meal, a celebration, or a comforting takeaway after a long day.",
 };
 
 export const timeline = [
-  { year: "2013", event: "Ruchi opens as a 10-table roadside kitchen in Mavoor." },
-  { year: "2016", event: "Expanded seating and added a dedicated biriyani kitchen." },
-  { year: "2019", event: "Launched home delivery across Mavoor and Areacode." },
-  { year: "2022", event: "Catering wing launched — weddings, events, corporate orders." },
-  { year: "2024", event: "Crossed 60,000 orders delivered; renovated dining hall." },
+  { year: "2017", event: "Saffron House opens as a cozy family kitchen in Kochi." },
+  { year: "2019", event: "Expanded seating and added a dedicated biriyani and grill station." },
+  { year: "2021", event: "Launched home delivery across nearby neighborhoods and city routes." },
+  { year: "2023", event: "Catering wing launched for weddings, birthdays, and corporate events." },
+  { year: "2025", event: "Celebrated 50,000+ happy orders and refreshed the dining experience." },
 ];
 
 export const faqs = [
   { q: "Do you take advance table reservations?", a: "Yes — use the Reserve Table form on this site or call us directly. We recommend booking 2 hours ahead on weekends." },
-  { q: "Is home delivery available outside Mavoor?", a: "We currently deliver within a 7 km radius of Mavoor, including parts of Areacode and Koduvally." },
+  { q: "Is home delivery available outside Kochi?", a: "We currently deliver within a 10 km radius of our main branch, including nearby neighborhoods and select city routes." },
   { q: "Can you cater for weddings and large events?", a: "Yes, our catering wing handles weddings, birthdays, corporate events and school functions of any size. Use the Catering form to get a quote." },
   { q: "Do you have parking?", a: "Yes, free parking for both two-wheelers and four-wheelers is available right outside the restaurant." },
-  { q: "What are your opening hours?", a: "We're open every day from 6:00 AM to 10:00 PM, including public holidays." },
+  { q: "What are your opening hours?", a: "We're open every day from 10:00 AM to 11:00 PM, including public holidays." },
 ];

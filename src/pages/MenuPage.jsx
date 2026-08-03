@@ -79,7 +79,7 @@ export default function MenuPage() {
 
         <div className="flex flex-col xs:flex-row items-start xs:items-center justify-between gap-2 mb-5 sm:mb-6">
           <p className="text-sm text-ink/50">{items.length} dishes found</p>
-          <a href="/menu-ruchi-restaurant.pdf" download className="flex items-center gap-1.5 text-sm font-semibold text-chili hover:underline">
+          <a href="/menu-saffron-house.pdf" download className="flex items-center gap-1.5 text-sm font-semibold text-chili hover:underline">
             <Download size={14} /> Download Menu PDF
           </a>
         </div>

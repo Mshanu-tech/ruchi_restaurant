@@ -12,10 +12,10 @@ export default function ContactPage() {
           <div>
             <div className="rounded-3xl overflow-hidden shadow-lg mb-6 h-72">
               <iframe
-                title="Ruchi Restaurant location"
+                title="Saffron House location"
                 className="w-full h-full border-0"
                 loading="lazy"
-                src="https://www.google.com/maps?q=Kozhikode+Mavoor+Areacode+Road,+Mavoor,+Kerala+673661&output=embed"
+                src="https://www.google.com/maps?q=12,+River+View+Street,+New+Town,+Kochi,+Kerala+682001&output=embed"
               />
             </div>
 
@@ -23,24 +23,24 @@ export default function ContactPage() {
               <div className="bg-white rounded-2xl p-5 shadow-[0_4px_16px_rgba(0,0,0,0.04)]">
                 <MapPin className="text-chili mb-2" size={20} />
                 <p className="font-semibold text-sm mb-1">Address</p>
-                <p className="text-xs text-ink/55 leading-relaxed">Kozhikode - Mavoor - Areacode Road, Mavoor, Kerala 673661</p>
+                <p className="text-xs text-ink/55 leading-relaxed">12, River View Street, New Town, Kochi, Kerala 682001</p>
               </div>
               <div className="bg-white rounded-2xl p-5 shadow-[0_4px_16px_rgba(0,0,0,0.04)]">
                 <Clock className="text-curry mb-2" size={20} />
                 <p className="font-semibold text-sm mb-1">Hours</p>
-                <p className="text-xs text-ink/55">Everyday, 6:00 AM – 10:00 PM</p>
+                <p className="text-xs text-ink/55">Everyday, 10:00 AM – 11:00 PM</p>
               </div>
             </div>
 
             <div className="flex flex-wrap gap-3">
-              <a href="tel:+919747266296" className="flex items-center gap-2 px-5 py-3 rounded-full bg-ink text-cream text-sm font-semibold hover:-translate-y-0.5 transition-transform">
+              <a href="tel:+919876543210" className="flex items-center gap-2 px-5 py-3 rounded-full bg-ink text-cream text-sm font-semibold hover:-translate-y-0.5 transition-transform">
                 <Phone size={16} /> Call Us
               </a>
-              <a href="https://wa.me/919747266296" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-5 py-3 rounded-full bg-curry text-white text-sm font-semibold hover:-translate-y-0.5 transition-transform">
+              <a href="https://wa.me/919876543210" target="_blank" rel="noreferrer" className="flex items-center gap-2 px-5 py-3 rounded-full bg-curry text-white text-sm font-semibold hover:-translate-y-0.5 transition-transform">
                 <MessageCircle size={16} /> WhatsApp
               </a>
               <a
-                href="https://www.google.com/maps/dir/?api=1&destination=Kozhikode+Mavoor+Areacode+Road,+Mavoor,+Kerala+673661"
+                href="https://www.google.com/maps/dir/?api=1&destination=12,+River+View+Street,+New+Town,+Kochi,+Kerala+682001"
                 target="_blank" rel="noreferrer"
                 className="flex items-center gap-2 px-5 py-3 rounded-full border-2 border-ink/10 text-sm font-semibold hover:border-chili hover:text-chili transition-colors"
               >
